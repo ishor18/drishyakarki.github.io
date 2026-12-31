@@ -3,23 +3,35 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.emailjs.com; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="theme-color" content="#0c0f13">
-    <title>Projects | Drishya Karki</title>
-    <meta name="description" content="Open-source AI and deep learning projects by Drishya Karki.">
+    <title>Projects by Drishya Karki</title>
+    <meta name="description" content="Open source projects by Drishya Karki, including a library for sports video models, football data tools and translation for Nepal Bhasa.">
+    <meta name="robots" content="max-image-preview:large">
     <link rel="canonical" href="https://drishyakarki.com.np/projects.html">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Projects | Drishya Karki">
-    <meta property="og:description" content="Open-source AI and deep learning projects by Drishya Karki.">
+    <meta property="og:site_name" content="Drishya Karki">
+    <meta property="og:title" content="Projects by Drishya Karki">
+    <meta property="og:description" content="Open source projects by Drishya Karki, including a library for sports video models, football data tools and translation for Nepal Bhasa.">
     <meta property="og:url" content="https://drishyakarki.com.np/projects.html">
     <meta property="og:image" content="https://drishyakarki.com.np/images/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Drishya Karki. The Nepali word दृश्य over misty mountains, with a small house and the sun.">
     <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/style.css?v=e2359407">
+    <script src="js/content.js?v=0425d507" defer></script>
+    <script src="js/render.js?v=ae42b1a8" defer></script>
+    <script src="js/script.js?v=6109b629" defer></script>
+    <!-- build:data -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://drishyakarki.com.np/projects.html#page","url":"https://drishyakarki.com.np/projects.html","name":"Projects by Drishya Karki","isPartOf":{"@id":"https://drishyakarki.com.np/#website"},"about":{"@type":"Person","@id":"https://drishyakarki.com.np/#person","name":"Drishya Karki","url":"https://drishyakarki.com.np/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Drishya Karki","item":"https://drishyakarki.com.np/"},{"@type":"ListItem","position":2,"name":"Projects by Drishya Karki","item":"https://drishyakarki.com.np/projects.html"}]}]}</script>
+    <!-- /build:data -->
 </head>
 
 <body>
@@ -27,14 +39,14 @@
 
     <nav class="navbar" aria-label="Main">
         <div class="container">
-            <a href="index.html" class="nav-logo">Drishya Karki</a>
+            <a href="./" class="nav-logo">Drishya Karki</a>
             <button type="button" class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false">Menu</button>
             <div class="nav-links" id="navLinks">
                 <a href="about.html">About</a>
                 <a href="research.html">Research</a>
                 <a href="projects.html" aria-current="page">Projects</a>
                 <a href="about.html#experience">Experience</a>
-                <a href="index.html#updates">Updates</a>
+                <a href="./#updates">Updates</a>
                 <a href="skills.html">Skills</a>
                 <a href="contact.html">Contact</a>
             </div>
@@ -45,23 +57,40 @@
         <section id="projects">
             <div class="container">
                 <h1 class="page-title">Projects</h1>
-                <div data-list="projects"></div>
+                <!-- build:projects -->
+                <div data-list="projects">
+            <article class="project">
+                <h2 class="item-title">OpenSportsLib</h2>
+                <p>A Python library for training sports video models.</p>
+                
+        <p class="link-row">
+        <a href="https://github.com/OpenSportsLab/opensportslib" target="_blank" rel="noopener noreferrer" aria-label="Code, OpenSportsLib">Code</a>
+        <a href="https://opensportslab.github.io/opensportslib/" target="_blank" rel="noopener noreferrer" aria-label="Docs, OpenSportsLib">Docs</a></p>
+            </article>
+            <article class="project">
+                <h2 class="item-title">football_tools</h2>
+                <p>Scripts for analysing and visualising football data.</p>
+                
+        <p class="link-row">
+        <a href="https://github.com/drishyakarki/football_tools" target="_blank" rel="noopener noreferrer" aria-label="Code, football_tools">Code</a></p>
+            </article>
+            <article class="project">
+                <h2 class="item-title">TongueTechies</h2>
+                <p>Translation between Nepal Bhasa and English.</p>
+                
+        <p class="link-row">
+        <a href="https://github.com/TongueTechies/" target="_blank" rel="noopener noreferrer" aria-label="Code, TongueTechies">Code</a></p>
+            </article></div>
+                <!-- /build:projects -->
             </div>
         </section>
     </main>
 
     <footer>
         <div class="container">
-            <p>&copy; 2026 Drishya Karki</p>
+            <p>&copy; Drishya Karki</p>
         </div>
     </footer>
-
-    <noscript>
-        <p class="container">This page needs JavaScript to list my work. You can also find it on <a href="https://scholar.google.com/citations?user=kEiZrhYAAAAJ">Google Scholar</a> and <a href="https://github.com/drishyakarki">GitHub</a>.</p>
-    </noscript>
-
-    <script src="js/content.js?v=2"></script>
-    <script src="js/script.js?v=2"></script>
 </body>
 
 </html>

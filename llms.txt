@@ -1,0 +1,43 @@
+# Drishya Karki
+
+> AI researcher from Nepal working on computer vision and language models. AI Researcher at White Cloud Digital and master's student in computer science at the University of Liège, Belgium.
+
+His name, Drishya (दृश्य), means "scene" in Nepali.
+
+## Pages
+
+- [Drishya Karki | AI Researcher in Vision and Language](https://drishyakarki.com.np/)
+- [About Drishya Karki | AI Researcher from Nepal](https://drishyakarki.com.np/about.html)
+- [Research Papers by Drishya Karki](https://drishyakarki.com.np/research.html)
+- [Projects by Drishya Karki](https://drishyakarki.com.np/projects.html)
+- [Skills and Tools | Drishya Karki](https://drishyakarki.com.np/skills.html)
+- [Contact Drishya Karki](https://drishyakarki.com.np/contact.html)
+
+## Papers
+
+- [Pixels or Positions? Benchmarking Modalities in Group Activity Recognition](https://openaccess.thecvf.com/content/CVPR2026W/CVsports/html/Karki_Pixels_or_Positions_Benchmarking_Modalities_in_Group_Activity_Recognition_CVPRW_2026_paper.html): CVsports 2026 at CVPR. A small model that only follows player positions beat the best video model we tested.
+- [EasyMath: A 0-shot Math Benchmark for SLMs](https://arxiv.org/abs/2505.14852): arXiv preprint, 2025. A compact maths test for small language models.
+
+## Projects
+
+- [OpenSportsLib](https://github.com/OpenSportsLab/opensportslib): A Python library for training sports video models.
+- [football_tools](https://github.com/drishyakarki/football_tools): Scripts for analysing and visualising football data.
+- [TongueTechies](https://github.com/TongueTechies/): Translation between Nepal Bhasa and English.
+
+## Experience
+
+- AI Researcher, White Cloud Digital, Oct 2026 to now
+- Research Engineer, KAUST, remote, Jan 2026 to Aug 2026
+- Research Intern, Visiting Student, KAUST, remote, Nov 2024 to Nov 2025
+- AI Researcher, The AI Timeline, part-time, Jun 2024 to Nov 2024
+- AI and ML Engineer, Acid Integrations, remote, Nov 2023 to Nov 2024
+- AI and ML Intern, Acid Integrations, remote, Aug 2023 to Nov 2023
+
+## Profiles
+
+- <https://www.linkedin.com/in/drishya-karki/>
+- <https://github.com/drishyakarki>
+- <https://scholar.google.com/citations?user=kEiZrhYAAAAJ>
+- <https://www.researchgate.net/profile/Drishya-Karki>
+- <https://huggingface.co/drishya1>
+- <https://ivul.kaust.edu.sa/profiles/drishya-karki>

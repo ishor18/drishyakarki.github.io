@@ -3,24 +3,36 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.emailjs.com; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://api.emailjs.com; base-uri 'none'; form-action 'none'">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="theme-color" content="#0c0f13">
     <title>Drishya Karki | AI Researcher in Vision and Language</title>
-    <meta name="description" content="Drishya Karki is an AI researcher working on computer vision and language models, and an MSc student at the University of Liège.">
+    <meta name="description" content="Drishya Karki is an AI researcher from Nepal working on computer vision and language models, and a master's student at the University of Liège, Belgium.">
+    <meta name="robots" content="max-image-preview:large">
     <link rel="canonical" href="https://drishyakarki.com.np/">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Drishya Karki">
     <meta property="og:title" content="Drishya Karki | AI Researcher in Vision and Language">
-    <meta property="og:description" content="Drishya Karki is an AI researcher working on computer vision and language models, and an MSc student at the University of Liège.">
+    <meta property="og:description" content="Drishya Karki is an AI researcher from Nepal working on computer vision and language models, and a master's student at the University of Liège, Belgium.">
     <meta property="og:url" content="https://drishyakarki.com.np/">
     <meta property="og:image" content="https://drishyakarki.com.np/images/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Drishya Karki. The Nepali word दृश्य over misty mountains, with a small house and the sun.">
     <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/style.css?v=2">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Drishya Karki", "url": "https://drishyakarki.com.np/", "image": "https://drishyakarki.com.np/images/dk.webp", "jobTitle": "AI Researcher", "worksFor": {"@type": "Organization", "name": "White Cloud Digital"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Pokhara University"}, "knowsAbout": ["Computer vision", "Video understanding", "Language models", "Action recognition", "Representation learning", "Efficient model design"], "sameAs": ["https://www.linkedin.com/in/drishya-karki/", "https://github.com/drishyakarki", "https://scholar.google.com/citations?user=kEiZrhYAAAAJ", "https://www.researchgate.net/profile/Drishya-Karki"], "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Liège", "url": "https://www.uliege.be/"}}</script>
+    <link rel="stylesheet" href="css/style.css?v=e2359407">
+    <script src="js/content.js?v=0425d507" defer></script>
+    <script src="js/render.js?v=ae42b1a8" defer></script>
+    <script src="js/script.js?v=6109b629" defer></script>
+    <script src="js/journey.js?v=ccd48958" defer></script>
+    <!-- build:data -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://drishyakarki.com.np/#website","name":"Drishya Karki","alternateName":["Drishya","drishyakarki.com.np"],"url":"https://drishyakarki.com.np/","inLanguage":"en","publisher":{"@id":"https://drishyakarki.com.np/#person"}},{"@type":"ProfilePage","@id":"https://drishyakarki.com.np/#page","url":"https://drishyakarki.com.np/","name":"Drishya Karki | AI Researcher in Vision and Language","isPartOf":{"@id":"https://drishyakarki.com.np/#website"},"mainEntity":{"@type":"Person","@id":"https://drishyakarki.com.np/#person","name":"Drishya Karki","givenName":"Drishya","familyName":"Karki","alternateName":["Drishya","दृश्य"],"url":"https://drishyakarki.com.np/","image":"https://drishyakarki.com.np/images/dk.webp","description":"AI researcher from Nepal working on computer vision and language models.","jobTitle":"AI Researcher","worksFor":{"@type":"Organization","name":"White Cloud Digital"},"affiliation":{"@type":"CollegeOrUniversity","name":"University of Liège","url":"https://www.uliege.be/"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Pokhara University"},"knowsAbout":["Computer vision","Video understanding","Language models","Action recognition","Representation learning"],"sameAs":["https://www.linkedin.com/in/drishya-karki/","https://github.com/drishyakarki","https://scholar.google.com/citations?user=kEiZrhYAAAAJ","https://www.researchgate.net/profile/Drishya-Karki","https://huggingface.co/drishya1","https://ivul.kaust.edu.sa/profiles/drishya-karki"]}}]}</script>
+    <!-- /build:data -->
 </head>
 
 <body>
@@ -46,7 +58,7 @@
         <section class="scene" id="home" aria-labelledby="scene-title">
             <div class="scene-art" role="img" aria-label="The Nepali word दृश्य, which means scene, rising behind mountains in the mist. A small house stands on a hill and the sun is coming up.">
                 <img src="images/scene/sun.svg" alt="" class="scene-sun" data-part="sun">
-                <img src="images/scene/mountains-far.svg" alt="" class="scene-mountains" data-part="mountains">
+                <img src="images/scene/mountains-far.svg" alt="" fetchpriority="high" class="scene-mountains" data-part="mountains">
                 <img src="images/scene/drishya.svg" alt="" class="scene-word" data-part="word">
                 <img src="images/scene/mountains-near.svg" alt="" class="scene-mountains" data-part="mountains">
                 <img src="images/scene/house.svg" alt="" class="scene-house" data-part="house">
@@ -67,7 +79,7 @@
             <div class="container">
                 <h2>About me</h2>
                 <div class="about-text">
-                    <p>I am an AI researcher at White Cloud Digital and a master's student in computer science at the University of Liège. Before that, I worked on video understanding with the SoccerNet team at KAUST.</p>
+                    <p>I am Drishya Karki, an AI researcher at White Cloud Digital and a master's student in computer science at the University of Liège. Before that, I worked on video understanding with the SoccerNet team at KAUST.</p>
                     <p>I like small models that are cheap to train and run. I am from <strong class="nepal">Nepal</strong>.</p>
                 </div>
             </div>
@@ -75,13 +87,87 @@
         <section id="research">
             <div class="container">
                 <h2>Research</h2>
-                <div data-list="papers"></div>
+                <!-- build:papers -->
+                <div data-list="papers">
+            <article class="paper">
+                <p class="meta date">CVsports 2026 at CVPR</p>
+                <div>
+                    <h3 class="item-title">Pixels or Positions? Benchmarking Modalities in Group Activity Recognition</h3>
+                    <p class="meta"><strong>Drishya Karki</strong>, Merey Ramazanova, Anthony Cioppa, Silvio Giancola, Bernard Ghanem</p>
+                    <p>A small model that only follows player positions beat the best video model we tested.</p>
+                    
+        <p class="link-row">
+        <a href="https://openaccess.thecvf.com/content/CVPR2026W/CVsports/html/Karki_Pixels_or_Positions_Benchmarking_Modalities_in_Group_Activity_Recognition_CVPRW_2026_paper.html" target="_blank" rel="noopener noreferrer" aria-label="Paper, Pixels or Positions? Benchmarking Modalities in Group Activity Recognition">Paper</a>
+        <a href="https://arxiv.org/abs/2511.12606" target="_blank" rel="noopener noreferrer" aria-label="arXiv, Pixels or Positions? Benchmarking Modalities in Group Activity Recognition">arXiv</a>
+        <a href="https://github.com/drishyakarki/pixels_vs_positions" target="_blank" rel="noopener noreferrer" aria-label="Code, Pixels or Positions? Benchmarking Modalities in Group Activity Recognition">Code</a>
+        <a href="https://huggingface.co/datasets/OpenSportsLab/SoccerNet-GAR" target="_blank" rel="noopener noreferrer" aria-label="Dataset, Pixels or Positions? Benchmarking Modalities in Group Activity Recognition">Dataset</a>
+        <a href="https://www.soccer-net.org/challenges/2027" target="_blank" rel="noopener noreferrer" aria-label="Challenge, Pixels or Positions? Benchmarking Modalities in Group Activity Recognition">Challenge</a></p>
+                    
+        <details class="cite">
+            <summary>Cite this paper</summary>
+            <pre tabindex="0">@inproceedings{karki2026pixels,
+  title     = {Pixels or Positions? Benchmarking Modalities in Group Activity Recognition},
+  author    = {Karki, Drishya and Ramazanova, Merey and Cioppa, Anthony and Giancola, Silvio and Ghanem, Bernard},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+  year      = {2026}
+}</pre>
+            <button type="button" class="btn btn-small" data-copy>Copy BibTeX</button>
+        </details>
+                </div>
+            </article>
+            <article class="paper">
+                <p class="meta date">arXiv preprint, 2025</p>
+                <div>
+                    <h3 class="item-title">EasyMath: A 0-shot Math Benchmark for SLMs</h3>
+                    <p class="meta"><strong>Drishya Karki</strong>, Michiel Kamphuis, Angelecia Frey</p>
+                    <p>A compact maths test for small language models.</p>
+                    
+        <p class="link-row">
+        <a href="https://arxiv.org/abs/2505.14852" target="_blank" rel="noopener noreferrer" aria-label="Paper, EasyMath: A 0-shot Math Benchmark for SLMs">Paper</a></p>
+                    
+        <details class="cite">
+            <summary>Cite this paper</summary>
+            <pre tabindex="0">@article{karki2025easymath,
+  title   = {EasyMath: A 0-shot Math Benchmark for SLMs},
+  author  = {Karki, Drishya and Kamphuis, Michiel and Frey, Angelecia},
+  journal = {arXiv preprint arXiv:2505.14852},
+  year    = {2025}
+}</pre>
+            <button type="button" class="btn btn-small" data-copy>Copy BibTeX</button>
+        </details>
+                </div>
+            </article></div>
+                <!-- /build:papers -->
             </div>
         </section>
         <section id="projects">
             <div class="container">
                 <h2>Projects</h2>
-                <div data-list="projects"></div>
+                <!-- build:projects -->
+                <div data-list="projects">
+            <article class="project">
+                <h3 class="item-title">OpenSportsLib</h3>
+                <p>A Python library for training sports video models.</p>
+                
+        <p class="link-row">
+        <a href="https://github.com/OpenSportsLab/opensportslib" target="_blank" rel="noopener noreferrer" aria-label="Code, OpenSportsLib">Code</a>
+        <a href="https://opensportslab.github.io/opensportslib/" target="_blank" rel="noopener noreferrer" aria-label="Docs, OpenSportsLib">Docs</a></p>
+            </article>
+            <article class="project">
+                <h3 class="item-title">football_tools</h3>
+                <p>Scripts for analysing and visualising football data.</p>
+                
+        <p class="link-row">
+        <a href="https://github.com/drishyakarki/football_tools" target="_blank" rel="noopener noreferrer" aria-label="Code, football_tools">Code</a></p>
+            </article>
+            <article class="project">
+                <h3 class="item-title">TongueTechies</h3>
+                <p>Translation between Nepal Bhasa and English.</p>
+                
+        <p class="link-row">
+        <a href="https://github.com/TongueTechies/" target="_blank" rel="noopener noreferrer" aria-label="Code, TongueTechies">Code</a></p>
+            </article></div>
+                <!-- /build:projects -->
             </div>
         </section>
         <section id="experience" class="experience">
@@ -100,24 +186,168 @@
                         <path class="journey-line"/>
                         <circle class="journey-sun"/>
                     </svg>
-                    <ol data-list="experience"></ol>
+                    <!-- build:experience -->
+                    <ol data-list="experience">
+            <li>
+                <span class="meta date">Aug 2023 to Nov 2023</span>
+                <span class="item-title">AI and ML Intern</span>
+                <span class="meta">Acid Integrations, remote</span>
+            </li>
+            <li>
+                <span class="meta date">Nov 2023 to Nov 2024</span>
+                <span class="item-title">AI and ML Engineer</span>
+                <span class="meta">Acid Integrations, remote</span>
+            </li>
+            <li>
+                <span class="meta date">Jun 2024 to Nov 2024</span>
+                <span class="item-title">AI Researcher</span>
+                <span class="meta">The AI Timeline, part-time</span>
+            </li>
+            <li>
+                <span class="meta date">Nov 2024 to Nov 2025</span>
+                <span class="item-title">Research Intern, Visiting Student</span>
+                <span class="meta">KAUST, remote</span>
+            </li>
+            <li>
+                <span class="meta date">Jan 2026 to Aug 2026</span>
+                <span class="item-title">Research Engineer</span>
+                <span class="meta">KAUST, remote</span>
+            </li>
+            <li>
+                <span class="meta date">Oct 2026 to now</span>
+                <span class="item-title">AI Researcher</span>
+                <span class="meta">White Cloud Digital</span>
+            </li></ol>
+                    <!-- /build:experience -->
                 </div>
                 <h3 class="timeline-title">Education</h3>
-                <ul class="timeline" data-list="education"></ul>
+                <!-- build:education -->
+                <ul class="timeline" data-list="education">
+        <li>
+            <span class="meta date">Sep 2026 to 2028</span>
+            <span class="item-title">MSc in Computer Science, intelligent systems</span>
+            <span class="meta">University of Liège, Belgium</span>
+        </li>
+        <li>
+            <span class="meta date">Jan 2019 to Sep 2024</span>
+            <span class="item-title">Bachelor in Computer Engineering</span>
+            <span class="meta">Pokhara University, Nepal</span>
+        </li></ul>
+                <!-- /build:education -->
                 <h3 class="timeline-title">Certificates and awards</h3>
-                <ul class="timeline" data-list="awards"></ul>
+                <!-- build:awards -->
+                <ul class="timeline" data-list="awards">
+        <li>
+            <span class="meta date">Mar 2024</span>
+            <span class="item-title">
+        <a href="https://www.coursera.org/account/accomplishments/verify/KRVXQQ7VXHE6" target="_blank" rel="noopener noreferrer">Generative AI with Large Language Models</a></span>
+            <span class="meta">DeepLearning.AI and AWS</span>
+        </li>
+        <li>
+            <span class="meta date">Dec 2023</span>
+            <span class="item-title">
+        <a href="https://www.coursera.org/account/accomplishments/specialization/PFXS5UXFDN78" target="_blank" rel="noopener noreferrer">Machine Learning Engineering for Production (MLOps)</a></span>
+            <span class="meta">DeepLearning.AI</span>
+        </li>
+        <li>
+            <span class="meta date">Dec 2023</span>
+            <span class="item-title">Deep Learning Specialization</span>
+            <span class="meta">DeepLearning.AI</span>
+        </li>
+        <li>
+            <span class="meta date">Dec 2023</span>
+            <span class="item-title">Runner-up, Leapfrog Revampathon</span>
+            <span class="meta">Leapfrog Technology</span>
+        </li></ul>
+                <!-- /build:awards -->
             </div>
         </section>
         <section id="updates">
             <div class="container">
                 <h2>Updates</h2>
-                <ul class="updates" data-list="updates"></ul>
+                <!-- build:updates -->
+                <ul class="updates" data-list="updates">
+            <li>
+                <span class="meta date">Oct 2026</span>
+                <span>
+        <a href="https://www.soccer-net.org/challenges/2027" target="_blank" rel="noopener noreferrer">SoccerNet 2027 opens a challenge built on our SoccerNet-GAR dataset</a></span>
+            </li>
+            <li>
+                <span class="meta date">Oct 2026</span>
+                <span>Joined White Cloud Digital as an AI Researcher</span>
+            </li>
+            <li>
+                <span class="meta date">Sep 2026</span>
+                <span>Started my master&#39;s in Computer Science at the University of Liège</span>
+            </li>
+            <li>
+                <span class="meta date">Mar 2026</span>
+                <span>
+        <a href="https://openaccess.thecvf.com/content/CVPR2026W/CVsports/html/Karki_Pixels_or_Positions_Benchmarking_Modalities_in_Group_Activity_Recognition_CVPRW_2026_paper.html" target="_blank" rel="noopener noreferrer">Pixels or Positions? accepted to CVsports 2026 at CVPR</a></span>
+            </li>
+            <li>
+                <span class="meta date">Jan 2026</span>
+                <span>Joined KAUST as a Research Engineer</span>
+            </li></ul>
+        <details class="older">
+            <summary>Older updates</summary>
+            <ul class="updates">
+            <li>
+                <span class="meta date">Nov 2025</span>
+                <span>
+        <a href="https://arxiv.org/abs/2511.12606" target="_blank" rel="noopener noreferrer">Pixels or Positions? released on arXiv</a></span>
+            </li>
+            <li>
+                <span class="meta date">May 2025</span>
+                <span>
+        <a href="https://arxiv.org/abs/2505.14852" target="_blank" rel="noopener noreferrer">EasyMath released on arXiv</a></span>
+            </li>
+            <li>
+                <span class="meta date">Nov 2024</span>
+                <span>Started a research internship at KAUST</span>
+            </li>
+            <li>
+                <span class="meta date">Nov 2023</span>
+                <span>Became an AI and ML Engineer at Acid Integrations</span>
+            </li>
+            <li>
+                <span class="meta date">Aug 2023</span>
+                <span>Joined Acid Integrations as an AI and ML Intern</span>
+            </li></ul>
+        </details>
+                <!-- /build:updates -->
             </div>
         </section>
         <section id="skills">
             <div class="container">
                 <h2>Skills</h2>
-                <dl class="skills" data-list="skills"></dl>
+                <!-- build:skills -->
+                <dl class="skills" data-list="skills">
+            <div>
+                <dt>Research areas</dt>
+                <dd>Video understanding, Action recognition and spotting, Multimodal learning, Representation learning, Model interpretability</dd>
+            </div>
+            <div>
+                <dt>Model architectures</dt>
+                <dd>Transformers, Graph neural networks (GNNs), Convolutional neural networks (CNNs), Large language models (LLMs)</dd>
+            </div>
+            <div>
+                <dt>Machine learning</dt>
+                <dd>PyTorch, Hugging Face, scikit-learn, OpenCV</dd>
+            </div>
+            <div>
+                <dt>Data and visualisation</dt>
+                <dd>NumPy, Pandas, SciPy, Matplotlib</dd>
+            </div>
+            <div>
+                <dt>Programming</dt>
+                <dd>Python, C++</dd>
+            </div>
+            <div>
+                <dt>Tools and deployment</dt>
+                <dd>FastAPI, Flask, Docker, Git, Linux</dd>
+            </div></dl>
+                <!-- /build:skills -->
             </div>
         </section>
         <section id="contact">
@@ -131,10 +361,10 @@
                             <li><a href="mailto:karkidrishya1@gmail.com"><svg viewBox="0 0 512 512" aria-hidden="true"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg>karkidrishya1@gmail.com</a></li>
                             <li><a href="https://wa.me/9779816023314" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>WhatsApp +977 9816023314</a></li>
                             <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Li%C3%A8ge+Belgium" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 384 512" aria-hidden="true"><path d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"/></svg>Liège, Belgium</a></li>
-                            <li><a href="https://www.linkedin.com/in/drishya-karki/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>LinkedIn</a></li>
-                            <li><a href="https://github.com/drishyakarki" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 496 512" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>GitHub</a></li>
-                            <li><a href="https://scholar.google.com/citations?user=kEiZrhYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 512 512" aria-hidden="true"><path d="M390.9 298.5c0 0 0 .1 .1 .1c9.2 19.4 14.4 41.1 14.4 64C405.3 445.1 338.5 512 256 512s-149.3-66.9-149.3-149.3c0-22.9 5.2-44.6 14.4-64h0c1.7-3.6 3.6-7.2 5.6-10.7c4.4-7.6 9.4-14.7 15-21.3c27.4-32.6 68.5-53.3 114.4-53.3c33.6 0 64.6 11.1 89.6 29.9c9.1 6.9 17.4 14.7 24.8 23.5c5.6 6.6 10.6 13.8 15 21.3c2 3.4 3.8 7 5.5 10.5zm26.4-18.8c-30.1-58.4-91-98.4-161.3-98.4s-131.2 40-161.3 98.4L0 202.7 256 0 512 202.7l-94.7 77.1z"/></svg>Google Scholar</a></li>
-                            <li><a href="https://www.researchgate.net/profile/Drishya-Karki" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M0 32v448h448V32H0zm262.2 334.4c-6.6 3-33.2 6-50-14.2-9.2-10.6-25.3-33.3-42.2-63.6-8.9 0-14.7 0-21.4-.6v46.4c0 23.5 6 21.2 25.8 23.9v8.1c-6.9-.3-23.1-.8-35.6-.8-13.1 0-26.1.6-33.6.8v-8.1c15.5-2.9 22-1.3 22-23.9V225c0-22.6-6.4-21-22-23.9V193c25.8 1 53.1-.6 70.9-.6 31.7 0 55.9 14.4 55.9 45.6 0 21.1-16.7 42.2-39.2 47.5 13.6 24.2 30 45.6 42.2 58.9 7.2 7.8 17.2 14.7 27.2 14.7v7.3zm22.9-135c-23.3 0-32.2-15.7-32.2-32.2V167c0-12.2 8.8-30.4 34-30.4s30.4 17.9 30.4 17.9l-10.7 7.2s-5.5-12.5-19.7-12.5c-7.9 0-19.7 7.3-19.7 19.7v26.8c0 13.4 6.6 23.3 17.9 23.3 14.1 0 21.5-10.9 21.5-26.8h-17.9v-10.7h30.4c0 20.5 4.7 49.9-34 49.9zm-116.5 44.7c-9.4 0-13.6-.3-20-.8v-69.7c6.4-.6 15-.6 22.5-.6 23.3 0 37.2 12.2 37.2 34.5 0 21.9-15 36.6-39.7 36.6z"/></svg>ResearchGate</a></li>
+                            <li><a href="https://www.linkedin.com/in/drishya-karki/" target="_blank" rel="me noopener noreferrer"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>LinkedIn</a></li>
+                            <li><a href="https://github.com/drishyakarki" target="_blank" rel="me noopener noreferrer"><svg viewBox="0 0 496 512" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>GitHub</a></li>
+                            <li><a href="https://scholar.google.com/citations?user=kEiZrhYAAAAJ&amp;hl=en" target="_blank" rel="me noopener noreferrer"><svg viewBox="0 0 512 512" aria-hidden="true"><path d="M390.9 298.5c0 0 0 .1 .1 .1c9.2 19.4 14.4 41.1 14.4 64C405.3 445.1 338.5 512 256 512s-149.3-66.9-149.3-149.3c0-22.9 5.2-44.6 14.4-64h0c1.7-3.6 3.6-7.2 5.6-10.7c4.4-7.6 9.4-14.7 15-21.3c27.4-32.6 68.5-53.3 114.4-53.3c33.6 0 64.6 11.1 89.6 29.9c9.1 6.9 17.4 14.7 24.8 23.5c5.6 6.6 10.6 13.8 15 21.3c2 3.4 3.8 7 5.5 10.5zm26.4-18.8c-30.1-58.4-91-98.4-161.3-98.4s-131.2 40-161.3 98.4L0 202.7 256 0 512 202.7l-94.7 77.1z"/></svg>Google Scholar</a></li>
+                            <li><a href="https://www.researchgate.net/profile/Drishya-Karki" target="_blank" rel="me noopener noreferrer"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M0 32v448h448V32H0zm262.2 334.4c-6.6 3-33.2 6-50-14.2-9.2-10.6-25.3-33.3-42.2-63.6-8.9 0-14.7 0-21.4-.6v46.4c0 23.5 6 21.2 25.8 23.9v8.1c-6.9-.3-23.1-.8-35.6-.8-13.1 0-26.1.6-33.6.8v-8.1c15.5-2.9 22-1.3 22-23.9V225c0-22.6-6.4-21-22-23.9V193c25.8 1 53.1-.6 70.9-.6 31.7 0 55.9 14.4 55.9 45.6 0 21.1-16.7 42.2-39.2 47.5 13.6 24.2 30 45.6 42.2 58.9 7.2 7.8 17.2 14.7 27.2 14.7v7.3zm22.9-135c-23.3 0-32.2-15.7-32.2-32.2V167c0-12.2 8.8-30.4 34-30.4s30.4 17.9 30.4 17.9l-10.7 7.2s-5.5-12.5-19.7-12.5c-7.9 0-19.7 7.3-19.7 19.7v26.8c0 13.4 6.6 23.3 17.9 23.3 14.1 0 21.5-10.9 21.5-26.8h-17.9v-10.7h30.4c0 20.5 4.7 49.9-34 49.9zm-116.5 44.7c-9.4 0-13.6-.3-20-.8v-69.7c6.4-.6 15-.6 22.5-.6 23.3 0 37.2 12.2 37.2 34.5 0 21.9-15 36.6-39.7 36.6z"/></svg>ResearchGate</a></li>
                         </ul>
                     </div>
                     <form class="contact-form" id="contact-form">
@@ -160,17 +390,9 @@
 
     <footer>
         <div class="container">
-            <p>&copy; 2026 Drishya Karki</p>
+            <p>&copy; Drishya Karki</p>
         </div>
     </footer>
-
-    <noscript>
-        <p class="container">This page needs JavaScript to list my work. You can also find it on <a href="https://scholar.google.com/citations?user=kEiZrhYAAAAJ">Google Scholar</a> and <a href="https://github.com/drishyakarki">GitHub</a>.</p>
-    </noscript>
-
-    <script src="js/content.js?v=2"></script>
-    <script src="js/script.js?v=2"></script>
-    <script src="js/journey.js?v=2"></script>
 </body>
 
 </html>

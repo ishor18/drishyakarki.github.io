@@ -1,5 +1,5 @@
 // All the content that changes over time lives in this file.
-// Edit it, commit and push, and every visitor sees the update.
+// Edit it, run "node tools/build.js", commit and push, and every visitor sees the update.
 //
 // Items appear in the order written here, so put the newest first.
 // Jobs are the exception: write them newest first too, and the trail plays them oldest first.

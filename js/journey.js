@@ -4,6 +4,8 @@
 document.addEventListener('DOMContentLoaded', () => {
     const journey = document.querySelector('.journey');
     if (!journey) return;
+    // Without this script the jobs are simply listed.
+    journey.classList.add('playing');
 
     const list = journey.querySelector('ol');
     const stops = [...list.children];
@@ -124,7 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!entry.isIntersecting) return;
             observer.disconnect();
             play();
-        }, { threshold: 0.4 });
+        }, { rootMargin: '0px 0px -35% 0px' });
         observer.observe(journey);
     }
 

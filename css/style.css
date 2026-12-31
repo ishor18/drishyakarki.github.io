@@ -13,6 +13,9 @@
     --text: #eef2f6;
     --muted: #a5b0bd;
     --accent: #6aa8ff;
+    --title: #7bd6a4;
+    --skill-title: #f0a48f;
+    --date: #a9c8f2;
     --warning: #ffb4a0;
     --gap: clamp(1.5rem, 4vw, 3.5rem);
 }
@@ -76,12 +79,14 @@ h2,
     line-height: 1.2;
     letter-spacing: -0.01em;
     margin-bottom: 2rem;
+    color: var(--title);
 }
 
 .item-title {
     font-size: 1.25rem;
     letter-spacing: 0;
     margin-bottom: 0;
+    color: var(--text);
 }
 
 p {
@@ -108,6 +113,10 @@ section {
 
 .meta {
     color: var(--muted);
+}
+
+.date {
+    color: var(--date);
 }
 
 .skip-link {
@@ -273,11 +282,12 @@ section {
 
 .scene-text h1 {
     margin-bottom: 1rem;
+    color: var(--text);
 }
 
 .scene-text strong {
     font-weight: 600;
-    color: #f6dcae;
+    color: var(--title);
 }
 
 .scene-caption {
@@ -389,13 +399,13 @@ section {
     padding: 0 0 1.75rem 2.75rem;
 }
 
-.journey li > * {
+.journey.playing li > * {
     opacity: 0;
     transform: translateY(10px);
     transition: opacity 0.5s, transform 0.5s;
 }
 
-.journey .reached > * {
+.journey.playing .reached > * {
     opacity: 1;
     transform: none;
 }
@@ -476,6 +486,7 @@ section {
 .timeline-title {
     margin: 2.5rem 0 1rem;
     font-size: 1.375rem;
+    color: var(--title);
 }
 
 /* Research */
@@ -566,6 +577,7 @@ section {
 .skills dt {
     font-size: 1.125rem;
     font-weight: 600;
+    color: var(--skill-title);
 }
 
 .skills dd {
@@ -705,6 +717,42 @@ footer {
     .updates li {
         grid-template-columns: minmax(0, 1fr);
         gap: 0;
+    }
+}
+
+/* Browsers without JavaScript cannot open the phone menu, so it stays open */
+@media (scripting: none) {
+    .navbar {
+        position: static;
+    }
+
+    .nav-toggle {
+        display: none;
+    }
+
+    .navbar .container {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        display: flex;
+        position: static;
+        flex-flow: row wrap;
+        gap: 0 1rem;
+        padding: 0;
+        border: 0;
+    }
+}
+
+/* A printed page shows all the jobs, even if the trail has not played */
+@media print {
+    .journey.playing li > * {
+        opacity: 1;
+        transform: none;
+    }
+
+    .navbar {
+        position: static;
     }
 }
 
