@@ -8,11 +8,11 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="theme-color" content="#0c0f13">
     <title>About | Drishya Karki</title>
-    <meta name="description" content="About Drishya Karki, an AI researcher in video understanding and MSc student at the University of Liège.">
+    <meta name="description" content="About Drishya Karki, an AI researcher in computer vision and language models, and MSc student at the University of Liège.">
     <link rel="canonical" href="https://drishyakarki.com.np/about.html">
     <meta property="og:type" content="website">
     <meta property="og:title" content="About | Drishya Karki">
-    <meta property="og:description" content="About Drishya Karki, an AI researcher in video understanding and MSc student at the University of Liège.">
+    <meta property="og:description" content="About Drishya Karki, an AI researcher in computer vision and language models, and MSc student at the University of Liège.">
     <meta property="og:url" content="https://drishyakarki.com.np/about.html">
     <meta property="og:image" content="https://drishyakarki.com.np/images/share.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -45,19 +45,30 @@
         <section id="about">
             <div class="container">
                 <h1 class="page-title">About me</h1>
-                <div class="about-grid">
-                    <img src="images/dk.webp" alt="Drishya Karki" class="portrait" width="560" height="640">
-                    <div class="about-text">
-                        <p>I am an AI researcher working on video understanding. I teach models to recognise actions in video, often football, with a preference for small models that are cheap to train and run. I spent almost two years on this with the SoccerNet team at KAUST.</p>
-                        <p>I am now doing a master's in computer science at the University of Liège, with a focus on intelligent systems. Alongside it, I help write an online course on large language and vision-language models at White Cloud Digital. I am originally from Jhapa, Nepal.</p>
-                    </div>
+                <div class="about-text">
+                    <p>I am an AI researcher at White Cloud Digital and a master's student in computer science at the University of Liège. Before that, I worked on video understanding with the SoccerNet team at KAUST.</p>
+                    <p>I like small models that are cheap to train and run. I am from <strong class="nepal">Nepal</strong>.</p>
                 </div>
             </div>
         </section>
-        <section id="experience">
+        <section id="experience" class="experience">
             <div class="container">
                 <h2>Experience</h2>
-                <ul class="timeline" data-list="experience"></ul>
+                <div class="journey">
+                    <svg aria-hidden="true">
+                        <defs>
+                            <linearGradient id="hillside" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#2b4564"/>
+                                <stop offset="0.95" stop-color="#0c0f13"/>
+                            </linearGradient>
+                        </defs>
+                        <path class="journey-hill" fill="url(#hillside)"/>
+                        <path class="journey-track"/>
+                        <path class="journey-line"/>
+                        <circle class="journey-sun"/>
+                    </svg>
+                    <ol data-list="experience"></ol>
+                </div>
                 <h3 class="timeline-title">Education</h3>
                 <ul class="timeline" data-list="education"></ul>
                 <h3 class="timeline-title">Certificates and awards</h3>
@@ -78,6 +89,7 @@
 
     <script src="js/content.js"></script>
     <script src="js/script.js"></script>
+    <script src="js/journey.js"></script>
 </body>
 
 </html>

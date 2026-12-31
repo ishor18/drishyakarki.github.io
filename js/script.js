@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }[c]));
 
     const link = (url, label, about) => `
-        <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"${about ? ` aria-label="${escapeHtml(`${label}: ${about}`)}"` : ''}>${escapeHtml(label)}</a>`;
+        <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"${about ? ` aria-label="${escapeHtml(`${label}, ${about}`)}"` : ''}>${escapeHtml(label)}</a>`;
 
     // Item titles sit one level below the heading of the section they are in.
     let level = 'h3';
@@ -26,16 +26,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const timelineItem = (e) => `
         <li>
             <span class="meta">${escapeHtml(e.date)}</span>
-            <div>
-                <p class="item-title">${escapeHtml(e.title)}</p>
-                <p class="meta">${escapeHtml(e.place)}</p>
-                ${e.description ? `<p>${escapeHtml(e.description)}</p>` : ''}
-                ${linkRow(e)}
-            </div>
+            <span class="item-title">${e.url ? link(e.url, e.title) : escapeHtml(e.title)}</span>
+            <span class="meta">${escapeHtml(e.place)}</span>
         </li>`;
 
     const templates = {
-        experience: timelineItem,
+        experience: (e) => `
+            <li>
+                <span class="meta">${escapeHtml(e.date)}</span>
+                <span class="item-title">${escapeHtml(e.title)}</span>
+                <span class="meta">${escapeHtml(e.place)}</span>
+            </li>`,
         education: timelineItem,
         awards: timelineItem,
         papers: (p) => `
@@ -52,10 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
         projects: (p) => `
             <article class="project">
                 ${heading(p.title)}
-                <div>
-                    <p>${escapeHtml(p.description)}</p>
-                    <p class="meta">${escapeHtml((p.tags || []).join(', '))}</p>
-                </div>
+                <p>${escapeHtml(p.description)}</p>
                 ${linkRow(p)}
             </article>`,
         updates: (u) => `
@@ -73,7 +71,18 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('[data-list]').forEach(container => {
         const name = container.dataset.list;
         level = container.closest('section').querySelector('h1') ? 'h2' : 'h3';
-        container.innerHTML = CONTENT[name].map(templates[name]).join('');
+        const items = CONTENT[name].map(templates[name]);
+        // The trail starts at the first job.
+        if (name === 'experience') items.reverse();
+        const shown = name === 'updates' ? 5 : items.length;
+        container.innerHTML = items.slice(0, shown).join('');
+        if (items.length > shown) {
+            container.insertAdjacentHTML('afterend', `
+                <details class="older">
+                    <summary>Older updates</summary>
+                    <ul class="updates">${items.slice(shown).join('')}</ul>
+                </details>`);
+        }
     });
 
     // The sections above fill in after the page loads, so a link such as
@@ -96,6 +105,27 @@ document.addEventListener('DOMContentLoaded', () => {
             setTimeout(() => { button.textContent = 'Copy BibTeX'; }, 2500);
         });
     });
+
+    // --- Scene: picking a word shows that part of the picture ---
+    const sceneParts = document.querySelectorAll('[data-part]');
+    const sceneWords = document.querySelectorAll('[data-find]');
+    let picked = '';
+
+    const showPart = (name) => {
+        sceneParts.forEach(part => part.classList.toggle('dimmed', name !== '' && part.dataset.part !== name));
+        sceneWords.forEach(word => word.setAttribute('aria-pressed', String(word.dataset.find === name)));
+    };
+
+    sceneWords.forEach(word => {
+        const name = word.dataset.find;
+        word.addEventListener('click', () => {
+            picked = picked === name ? '' : name;
+            showPart(picked);
+        });
+        word.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') showPart(name); });
+        word.addEventListener('pointerleave', () => showPart(picked));
+    });
+    showPart('');
 
     // --- Phone menu ---
     const navToggle = document.getElementById('navToggle');
