@@ -27,18 +27,18 @@
             <a href="index.html" class="nav-logo">Drishya<span>.</span></a>
             <div class="nav-links" id="navLinks">
                 <a href="index.html">Home</a>
-                <a href="index.html#about">About</a>
+                <a href="about.html">About</a>
                 <a href="index.html#important">Recent Updates</a>
                 <a href="research.html">Research</a>
                 <a href="projects.html">Projects</a>
                 <a href="skills.html" class="active-link">Skills</a>
                 <a href="contact.html" class="nav-cta">Get In Touch</a>
             </div>
-            <div class="nav-toggle" id="navToggle">
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-controls="navLinks" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
@@ -49,42 +49,8 @@
                 <h2 class="section-title">Technical Expertise</h2>
                 <div class="section-line"></div>
             </div>
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h3>Deep Learning & AI</h3>
-                    <div class="skill-tags">
-                        <span>PyTorch</span>
-                        <span>Scikit-learn</span>
-                        <span>NumPy</span>
-                        <span>Pandas</span>
-                        <span>HuggingFace</span>
-                        <span>OpenCV</span>
-                        <span>NLP</span>
-                        <span>Computer Vision</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Programming</h3>
-                    <div class="skill-tags">
-                        <span>Python</span>
-                        <span>C++</span>
-                        <span>JavaScript</span>
-                        <span>TypeScript</span>
-                        <span>Dart</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Frameworks & Tools</h3>
-                    <div class="skill-tags">
-                        <span>React</span>
-                        <span>Flutter</span>
-                        <span>Flask</span>
-                        <span>FastAPI</span>
-                        <span>Linux</span>
-                        <span>Git</span>
-                        <span>Docker</span>
-                    </div>
-                </div>
+            <div class="skills-container" id="skillsContainer">
+                <!-- Skills will be injected here by script.js -->
             </div>
         </div>
     </section>
@@ -98,6 +64,7 @@
     </footer>
 
     <!-- Custom JS -->
+    <script src="content.js"></script>
     <script src="script.js"></script>
 </body>
 

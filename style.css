@@ -24,6 +24,11 @@ html {
     scroll-behavior: smooth;
 }
 
+:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
 body {
     font-family: 'Outfit', sans-serif;
     background-color: var(--bg-dark);
@@ -158,6 +163,9 @@ ul {
 
 .nav-toggle {
     display: none;
+    background: none;
+    border: none;
+    padding: 0;
 }
 
 /* Hero Section */
@@ -423,6 +431,19 @@ ul {
     margin-bottom: 0.5rem;
 }
 
+/* Stretches the title link so the whole card is clickable */
+.project-card,
+.research-item,
+.update-item {
+    position: relative;
+}
+
+.card-link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+}
+
 /* Research & Important Sections */
 .research-list {
     display: flex;
@@ -657,7 +678,7 @@ ul {
     font-weight: 600;
 }
 
-.project-links a {
+.project-links {
     font-size: 1rem;
     font-weight: 600;
     color: var(--text-main);
@@ -666,7 +687,7 @@ ul {
     gap: 0.5rem;
 }
 
-.project-links a:hover {
+.project-card:hover .project-links {
     color: var(--primary-color);
 }
 
@@ -845,13 +866,13 @@ footer p {
     }
 
     .nav-links {
+        visibility: hidden;
         position: fixed;
         top: 0;
         right: -100%;
         width: 300px;
         height: 100vh;
-        background: var(--bg-navbar);
-        backdrop-filter: blur(20px);
+        background: var(--bg-dark);
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -863,6 +884,7 @@ footer p {
     }
 
     .nav-links.active {
+        visibility: visible;
         right: 0;
     }
 
