@@ -3,104 +3,81 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="About Drishya Karki, Research Engineer at KAUST specializing in Video Understanding and Deep Learning.">
-    <meta name="keywords" content="Drishya Karki, Deep Learning, KAUST, AI Research, Biography">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.emailjs.com; base-uri 'none'; form-action 'none'">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="theme-color" content="#0c0f13">
     <title>About | Drishya Karki</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="About Drishya Karki, an AI researcher in video understanding and MSc student at the University of Liège.">
+    <link rel="canonical" href="https://drishyakarki.com.np/about.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About | Drishya Karki">
+    <meta property="og:description" content="About Drishya Karki, an AI researcher in video understanding and MSc student at the University of Liège.">
+    <meta property="og:url" content="https://drishyakarki.com.np/about.html">
+    <meta property="og:image" content="https://drishyakarki.com.np/images/share.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">Drishya<span>.</span></a>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <nav class="navbar" aria-label="Main">
+        <div class="container">
+            <a href="index.html" class="nav-logo">Drishya Karki</a>
+            <button type="button" class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false">Menu</button>
             <div class="nav-links" id="navLinks">
-                <a href="index.html">Home</a>
-                <a href="about.html" class="active-link">About</a>
-                <a href="index.html#important">Recent Updates</a>
+                <a href="about.html" aria-current="page">About</a>
                 <a href="research.html">Research</a>
                 <a href="projects.html">Projects</a>
+                <a href="about.html#experience">Experience</a>
+                <a href="index.html#updates">Updates</a>
                 <a href="skills.html">Skills</a>
-                <a href="contact.html" class="nav-cta">Get In Touch</a>
+                <a href="contact.html">Contact</a>
             </div>
-            <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-controls="navLinks" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
         </div>
     </nav>
 
-    <!-- About Section -->
-    <section class="about section" id="about" style="padding-top: 150px; min-height: 80vh;">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About Me</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="about-grid">
-                <div class="about-image">
-                    <div class="profile-img-wrapper">
-                        <img src="dk.jpg" alt="Drishya Karki" class="profile-img">
-                    </div>
-                </div>
-                <div class="about-content">
+    <main id="main">
+        <section id="about">
+            <div class="container">
+                <h1 class="page-title">About me</h1>
+                <div class="about-grid">
+                    <img src="images/dk.webp" alt="Drishya Karki" class="portrait" width="560" height="640">
                     <div class="about-text">
-                        <p>
-                            I am a researcher passionate about pushing the boundaries of <strong>Deep Learning</strong>,
-                            specifically in the realms of video understanding, spatiotemporal learning, and efficient
-                            model design. Currently working as a <strong>Research Engineer at KAUST</strong> (King
-                            Abdullah University of Science and Technology), my work focuses on action recognition and
-                            representation learning from video data.
-                        </p>
-                        <p>
-                            Beyond research, I am a dedicated open-source developer, committed to bridging the gap
-                            between cutting-edge academic research and real-world software applications. I believe in
-                            building tools that make complex AI technologies accessible and efficient.
-                        </p>
-                        <div class="about-info">
-                            <div class="info-item">
-                                <span class="info-label">Current Role:</span>
-                                <span class="info-value">Research Engineer @ KAUST</span>
-                            </div>
-                            <div class="info-item">
-                                <span class="info-label">Education:</span>
-                                <span class="info-value">Bachelor in Computer Engineering, Pokhara University</span>
-                            </div>
-                            <div class="info-item">
-                                <span class="info-label">Location:</span>
-                                <span class="info-value">Arjundhara-05, Jhapa, Nepal</span>
-                            </div>
-                        </div>
+                        <p>I am an AI researcher working on video understanding. I teach models to recognise actions in video, often football, with a preference for small models that are cheap to train and run. I spent almost two years on this with the SoccerNet team at KAUST.</p>
+                        <p>I am now doing a master's in computer science at the University of Liège, with a focus on intelligent systems. Alongside it, I help write an online course on large language and vision-language models at White Cloud Digital. I am originally from Jhapa, Nepal.</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+        <section id="experience">
+            <div class="container">
+                <h2>Experience</h2>
+                <ul class="timeline" data-list="experience"></ul>
+                <h3 class="timeline-title">Education</h3>
+                <ul class="timeline" data-list="education"></ul>
+                <h3 class="timeline-title">Certificates and awards</h3>
+                <ul class="timeline" data-list="awards"></ul>
+            </div>
+        </section>
+    </main>
 
-    <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; 2026 Drishya Karki. All rights reserved.</p>
-            <p class="footer-note">Designed for high-performance AI research.</p>
+            <p>&copy; 2026 Drishya Karki</p>
         </div>
     </footer>
 
-    <!-- Custom JS -->
-    <script src="content.js"></script>
-    <script src="script.js"></script>
+    <noscript>
+        <p class="container">This page needs JavaScript to list my work. You can also find it on <a href="https://scholar.google.com/citations?user=kEiZrhYAAAAJ">Google Scholar</a> and <a href="https://github.com/drishyakarki">GitHub</a>.</p>
+    </noscript>
+
+    <script src="js/content.js"></script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>

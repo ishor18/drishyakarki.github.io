@@ -3,69 +3,65 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Technical expertise and skills of Drishya Karki in AI, Deep Learning, and Software Engineering.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.emailjs.com; base-uri 'none'; form-action 'none'">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="theme-color" content="#0c0f13">
     <title>Skills | Drishya Karki</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Programming languages, libraries and tools Drishya Karki works with.">
+    <link rel="canonical" href="https://drishyakarki.com.np/skills.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Skills | Drishya Karki">
+    <meta property="og:description" content="Programming languages, libraries and tools Drishya Karki works with.">
+    <meta property="og:url" content="https://drishyakarki.com.np/skills.html">
+    <meta property="og:image" content="https://drishyakarki.com.np/images/share.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">Drishya<span>.</span></a>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <nav class="navbar" aria-label="Main">
+        <div class="container">
+            <a href="index.html" class="nav-logo">Drishya Karki</a>
+            <button type="button" class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false">Menu</button>
             <div class="nav-links" id="navLinks">
-                <a href="index.html">Home</a>
                 <a href="about.html">About</a>
-                <a href="index.html#important">Recent Updates</a>
                 <a href="research.html">Research</a>
                 <a href="projects.html">Projects</a>
-                <a href="skills.html" class="active-link">Skills</a>
-                <a href="contact.html" class="nav-cta">Get In Touch</a>
+                <a href="about.html#experience">Experience</a>
+                <a href="index.html#updates">Updates</a>
+                <a href="skills.html" aria-current="page">Skills</a>
+                <a href="contact.html">Contact</a>
             </div>
-            <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-controls="navLinks" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
         </div>
     </nav>
 
-    <!-- Skills Section -->
-    <section class="skills section" id="skills" style="padding-top: 150px; min-height: 80vh;">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Technical Expertise</h2>
-                <div class="section-line"></div>
+    <main id="main">
+        <section id="skills">
+            <div class="container">
+                <h1 class="page-title">Skills</h1>
+                <dl class="skills" data-list="skills"></dl>
             </div>
-            <div class="skills-container" id="skillsContainer">
-                <!-- Skills will be injected here by script.js -->
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; 2026 Drishya Karki. All rights reserved.</p>
-            <p class="footer-note">Designed for high-performance AI research.</p>
+            <p>&copy; 2026 Drishya Karki</p>
         </div>
     </footer>
 
-    <!-- Custom JS -->
-    <script src="content.js"></script>
-    <script src="script.js"></script>
+    <noscript>
+        <p class="container">This page needs JavaScript to list my work. You can also find it on <a href="https://scholar.google.com/citations?user=kEiZrhYAAAAJ">Google Scholar</a> and <a href="https://github.com/drishyakarki">GitHub</a>.</p>
+    </noscript>
+
+    <script src="js/content.js"></script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
